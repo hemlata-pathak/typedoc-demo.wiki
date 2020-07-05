@@ -1,1 +1,1 @@
-Welcome to the typedoc-demo wiki!
+[Read me](https://github.com/hemlata-pathak/typedoc-demo/blob/master/docs/README.md)
